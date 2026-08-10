@@ -1,0 +1,83 @@
+
+text,category
+Payment failed while processing my order,Billing
+I was charged twice for the same subscription,Billing
+Need refund for cancelled order,Billing
+Invoice was not generated after payment,Billing
+Subscription renewal amount is incorrect,Billing
+Unable to update billing information,Billing
+Payment gateway shows transaction failed,Billing
+Refund has not been credited to my account,Billing
+Received incorrect invoice for my purchase,Billing
+Auto debit was deducted even after cancellation,Billing
+Billing address change is not being saved,Billing
+Credit card payment was declined unexpectedly,Billing
+Need copy of invoice for last month's purchase,Billing
+Tax amount on my invoice looks incorrect,Billing
+Subscription cancellation refund is still pending,Billing
+Payment confirmation email was not received,Billing
+Unable to download the billing receipt,Billing
+Bank transfer payment is showing as pending,Billing
+Incorrect amount was deducted from my wallet,Billing
+Need assistance with updating payment method,Billing
+Server is not responding to requests,Technical
+Unable to login to the application,Technical
+Database connection timeout error occurred,Technical
+Application crashes when uploading files,Technical
+API endpoint returns internal server error,Technical
+VPN connection is failing repeatedly,Technical
+Website shows blank page after login,Technical
+System performance is extremely slow today,Technical
+Error 500 appears when submitting the form,Technical
+Password reset link is not working,Technical
+Unable to connect to the remote server,Technical
+Mobile application freezes on startup,Technical
+Search functionality is not returning results,Technical
+Email notifications are not being delivered,Technical
+File download fails with network error,Technical
+User session expires immediately after login,Technical
+Application is consuming excessive memory,Technical
+Two factor authentication code is not accepted,Technical
+Dashboard graphs are not loading properly,Technical
+Printer integration is not working with the system,Technical
+I want to apply for annual leave,HR
+Salary slip for this month is missing,HR
+Payroll calculation seems incorrect,HR
+Need correction in attendance records,HR
+Requesting employee onboarding documents,HR
+Unable to access the payroll portal,HR
+Need update on leave approval status,HR
+My reimbursement claim has not been processed,HR
+Please update my employee contact details,HR
+Requesting information about company holiday policy,HR
+Need experience certificate for previous employment period,HR
+Requesting work from home approval for next week,HR
+Medical insurance details are not visible in the portal,HR
+Need help with employee ID card replacement,HR
+Unable to submit timesheet for the current month,HR
+Requesting clarification on overtime payment policy,HR
+Need update regarding my promotion review status,HR
+Employee attendance punch is not getting recorded,HR
+Please share the process for internal job transfer,HR
+My joining documents upload is showing an error,HR
+Need information about available services,General
+How can I update my profile information,General
+Requesting general support assistance,General
+I have a question regarding account features,General
+Please provide details about your pricing plans,General
+Where can I find the user documentation,General
+Need help understanding the dashboard options,General
+Want to know the process for account verification,General
+Can someone guide me on using the portal,General
+Looking for contact information of the support team,General
+How do I change the language settings in the portal,General
+Need information about the latest product updates,General
+Please share the link to the getting started guide,General
+I would like to know the supported browser versions,General
+Need help locating the settings page in the application,General
+Can you explain the difference between available plans,General
+Looking for tutorial videos on using the platform,General
+Please provide information about account security features,General
+Need guidance on customizing notification preferences,General
+Where can I submit feedback about the service,General
+```
